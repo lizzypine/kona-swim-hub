@@ -2,7 +2,7 @@ asgiref==3.8.1
 beautifulsoup4==4.11.1
 dj-database-url==1.2.0
 dj-email-url==1.0.6
-Django==5.2.17
+Django==5.2.20
 django-bootstrap-datepicker-plus==5.0.6
 django-bootstrap5==26.3
 django-turnstile==0.1.3
